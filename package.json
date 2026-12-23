@@ -1,0 +1,36 @@
+{
+  "name": "quickbucks",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "check-env": "node --env-file=.env scripts/check-env.js",
+    "migrate": "node --env-file=.env scripts/migrate.js",
+    "check-audit-log": "node --env-file=.env scripts/check-audit-log.js",
+    "eval": "node --env-file=.env evals/run.js",
+    "seed": "node --env-file=.env scripts/seed.js",
+    "reset-demo": "node --env-file=.env scripts/reset-demo.js",
+    "test": "node --env-file=.env --test \"tests/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@supabase/supabase-js": "^2.121.0",
+    "exceljs": "^4.4.0",
+    "jose": "^6.3.1",
+    "next": "^16.5.3",
+    "pdfjs-dist": "^6.5.438",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "pdfkit": "^0.21.0"
+  }
+}

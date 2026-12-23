@@ -1,0 +1,268 @@
+{
+  "case": "C09",
+  "description": "The seed statement (R28)",
+  "statement": {
+    "layout": "A",
+    "issuer": "Lichen Card Services",
+    "card_last4": "4821",
+    "period_start": "2026-11-01",
+    "period_end": "2026-11-30",
+    "payment_due_date": "2026-12-25",
+    "prints_transaction_count": true,
+    "summary": {
+      "previous_balance": 2184.37,
+      "payments": -2184.37,
+      "other_credits": 0,
+      "purchases": 2568.47,
+      "fees": 0,
+      "interest": 27.84,
+      "new_balance": 2596.31,
+      "transaction_count": 15,
+      "total_charges": 2596.31,
+      "total_credits": -2184.37,
+      "payments_and_credits_subtotal": null,
+      "purchases_subtotal": null,
+      "fees_and_interest_subtotal": null
+    }
+  },
+  "rows": [
+    {
+      "page": 1,
+      "line": 1,
+      "component": "purchase",
+      "date": "2026-11-02",
+      "raw_description": "ZOOM.US 888-799-9666 CA",
+      "amount": 15.99,
+      "direction": "charge",
+      "vendor": "Zoom",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "component": "payment",
+      "date": "2026-11-04",
+      "raw_description": "PAYMENT THANK YOU WEB",
+      "amount": -2184.37,
+      "direction": "credit",
+      "vendor": "Card payment",
+      "category": null,
+      "exclusion": "transfer",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-11-05",
+      "raw_description": "ADOBE *CREATIVE CLD 800-833-6687 CA",
+      "amount": 59.99,
+      "direction": "charge",
+      "vendor": "Adobe",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-11-06",
+      "raw_description": "DELTA AIR LINES 0062384756120 ATLANTA GA",
+      "amount": 412.8,
+      "direction": "charge",
+      "vendor": "Delta",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-11-07",
+      "raw_description": "AMAZON WEB SERVICES AWS.AMAZON.CO WA",
+      "amount": 87.42,
+      "direction": "charge",
+      "vendor": "Amazon Web Services",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-11-09",
+      "raw_description": "WEWORK MEMBERSHIP NEW YORK NY",
+      "amount": 450,
+      "direction": "charge",
+      "vendor": "WeWork",
+      "category": [
+        "rent_or_lease_other_business_property",
+        "office_expense"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-11-11",
+      "raw_description": "MARRIOTT CHICAGO DOWNTOWN CHICAGO IL",
+      "amount": 642.18,
+      "direction": "charge",
+      "vendor": "Marriott",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-11-12",
+      "raw_description": "DELTA AIR LINES 0062384756120 ATLANTA GA",
+      "amount": 389.2,
+      "direction": "charge",
+      "vendor": "Delta",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-11-13",
+      "raw_description": "SHELL OIL 57444012345 BOSTON MA",
+      "amount": 48.36,
+      "direction": "charge",
+      "vendor": "Shell",
+      "category": null,
+      "exclusion": "personal",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-11-13",
+      "raw_description": "DELTA AIR LINES 0062384756120 ATLANTA GA",
+      "amount": 45,
+      "direction": "charge",
+      "vendor": "Delta",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-11-16",
+      "raw_description": "LINKEDIN PREMIUM 855-655-5653 CA",
+      "amount": 59.99,
+      "direction": "charge",
+      "vendor": "LinkedIn",
+      "category": [
+        "software_and_subscriptions",
+        "dues_and_memberships"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 12,
+      "component": "purchase",
+      "date": "2026-11-18",
+      "raw_description": "MARRIOTT CHICAGO DOWNTOWN CHICAGO IL",
+      "amount": 318.45,
+      "direction": "charge",
+      "vendor": "Marriott",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 13,
+      "component": "purchase",
+      "date": "2026-11-22",
+      "raw_description": "ZOOM.US 888-799-9666 CA",
+      "amount": 15.99,
+      "direction": "charge",
+      "vendor": "Zoom",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 14,
+      "component": "purchase",
+      "date": "2026-11-25",
+      "raw_description": "AMAZON WEB SERVICES AWS.AMAZON.CO WA",
+      "amount": 23.1,
+      "direction": "charge",
+      "vendor": "Amazon Web Services",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 15,
+      "component": "interest",
+      "date": "2026-11-30",
+      "raw_description": "INTEREST CHARGE ON PURCHASES",
+      "amount": 27.84,
+      "direction": "charge",
+      "vendor": "Interest charge",
+      "category": [
+        "interest_other"
+      ],
+      "exclusion": null,
+      "finance_charge": true,
+      "rule_hit": false
+    }
+  ]
+}

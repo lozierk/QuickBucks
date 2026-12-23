@@ -1,0 +1,418 @@
+{
+  "case": "C06",
+  "description": "Saved rules: hits, a rule that differs from the model, Google Ads and Google Cloud, a Varies vendor",
+  "statement": {
+    "layout": "A",
+    "issuer": "Lichen Card Services",
+    "card_last4": "4821",
+    "period_start": "2026-04-01",
+    "period_end": "2026-04-30",
+    "payment_due_date": "2026-05-25",
+    "prints_transaction_count": true,
+    "summary": {
+      "previous_balance": 2208.73,
+      "payments": -2208.73,
+      "other_credits": 0,
+      "purchases": 3043.71,
+      "fees": 0,
+      "interest": 0,
+      "new_balance": 3043.71,
+      "transaction_count": 24,
+      "total_charges": 3043.71,
+      "total_credits": -2208.73,
+      "payments_and_credits_subtotal": null,
+      "purchases_subtotal": null,
+      "fees_and_interest_subtotal": null
+    }
+  },
+  "rows": [
+    {
+      "page": 1,
+      "line": 1,
+      "component": "purchase",
+      "date": "2026-04-01",
+      "raw_description": "MARRIOTT CHICAGO DOWNTOWN CHICAGO IL",
+      "amount": 644.44,
+      "direction": "charge",
+      "vendor": "Marriott",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "component": "purchase",
+      "date": "2026-04-03",
+      "raw_description": "DELTA AIR LINES 0062384756120 ATLANTA GA",
+      "amount": 594.08,
+      "direction": "charge",
+      "vendor": "Delta",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-04-04",
+      "raw_description": "HERTZ CAR RENTAL DENVER CO",
+      "amount": 410.42,
+      "direction": "charge",
+      "vendor": "Hertz",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-04-05",
+      "raw_description": "VERIZON WRLS P2154-01 800-922-0204 NJ",
+      "amount": 77.23,
+      "direction": "charge",
+      "vendor": "Verizon",
+      "category": [
+        "utilities"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-04-06",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 51.97,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 1,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-04-08",
+      "raw_description": "ZOOM.US 888-799-9666 CA",
+      "amount": 15.99,
+      "direction": "charge",
+      "vendor": "Zoom",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 1,
+      "line": 7,
+      "component": "payment",
+      "date": "2026-04-09",
+      "raw_description": "PAYMENT THANK YOU WEB",
+      "amount": -2208.73,
+      "direction": "credit",
+      "vendor": "Card payment",
+      "category": null,
+      "exclusion": "transfer",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-04-09",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 50.09,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 1,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-04-11",
+      "raw_description": "SLACK T04QXR8LK SAN FRANCISCO CA",
+      "amount": 17.03,
+      "direction": "charge",
+      "vendor": "Slack",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 1,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-04-14",
+      "raw_description": "NOTION LABS, INC. SAN FRANCISCO CA",
+      "amount": 12.22,
+      "direction": "charge",
+      "vendor": "Notion",
+      "category": [
+        "office_expense"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 1,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-04-14",
+      "raw_description": "FEDEX OFFICE 1234 BOSTON MA",
+      "amount": 115.84,
+      "direction": "charge",
+      "vendor": "FedEx Office",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 12,
+      "component": "purchase",
+      "date": "2026-04-15",
+      "raw_description": "COMCAST BUSINESS 800-391-3000 PA",
+      "amount": 94.97,
+      "direction": "charge",
+      "vendor": "Comcast Business",
+      "category": [
+        "utilities"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 13,
+      "component": "purchase",
+      "date": "2026-04-16",
+      "raw_description": "STARBUCKS STORE 08812 BOSTON MA",
+      "amount": 13.12,
+      "direction": "charge",
+      "vendor": "Starbucks",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 2,
+      "line": 1,
+      "component": "purchase",
+      "date": "2026-04-17",
+      "raw_description": "LINKEDIN PREMIUM 855-655-5653 CA",
+      "amount": 59.99,
+      "direction": "charge",
+      "vendor": "LinkedIn",
+      "category": [
+        "software_and_subscriptions",
+        "dues_and_memberships"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 2,
+      "component": "purchase",
+      "date": "2026-04-17",
+      "raw_description": "SWEETGREEN BOSTON MA",
+      "amount": 15.35,
+      "direction": "charge",
+      "vendor": "Sweetgreen",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-04-19",
+      "raw_description": "AMZN MKTP US*2K4LM91Q0 AMZN.COM BILL WA",
+      "amount": 110.09,
+      "direction": "charge",
+      "vendor": "Amazon Marketplace",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-04-19",
+      "raw_description": "STAPLES 00123 BOSTON MA",
+      "amount": 115.06,
+      "direction": "charge",
+      "vendor": "Staples",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-04-20",
+      "raw_description": "UDEMY ONLINE COURSE SAN FRANCISCO CA",
+      "amount": 99.86,
+      "direction": "charge",
+      "vendor": "Udemy",
+      "category": [
+        "education_and_training"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-04-21",
+      "raw_description": "PMI MEMBERSHIP NEWTOWN SQUARE PA",
+      "amount": 139,
+      "direction": "charge",
+      "vendor": "PMI",
+      "category": [
+        "dues_and_memberships"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-04-22",
+      "raw_description": "BEST BUY 00011234 BOSTON MA",
+      "amount": 68.79,
+      "direction": "charge",
+      "vendor": "Best Buy",
+      "category": [
+        "supplies",
+        "office_expense"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-04-26",
+      "raw_description": "NOTION LABS, INC. SAN FRANCISCO CA",
+      "amount": 13.22,
+      "direction": "charge",
+      "vendor": "Notion",
+      "category": [
+        "office_expense"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 2,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-04-27",
+      "raw_description": "GOOGLE *CLOUD 4K8JZQ CC@GOOGLE.COM",
+      "amount": 17.49,
+      "direction": "charge",
+      "vendor": "Google Cloud",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    },
+    {
+      "page": 2,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-04-28",
+      "raw_description": "AMZN MKTP US*2K4LM91Q0 AMZN.COM BILL WA",
+      "amount": 54.64,
+      "direction": "charge",
+      "vendor": "Amazon Marketplace",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-04-30",
+      "raw_description": "GOOGLE *ADS8812734 CC@GOOGLE.COM",
+      "amount": 252.82,
+      "direction": "charge",
+      "vendor": "Google Ads",
+      "category": [
+        "advertising"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": true
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "advertising",
+    "name": "Advertising",
+    "schedule_c_line": "8",
+    "label": "Advertising (line 8)"
+  },
+  {
+    "id": "parking_and_tolls",
+    "name": "Parking and tolls",
+    "schedule_c_line": "9",
+    "label": "Parking and tolls (line 9)"
+  },
+  {
+    "id": "commissions_and_fees",
+    "name": "Commissions and fees",
+    "schedule_c_line": "10",
+    "label": "Commissions and fees (line 10)"
+  },
+  {
+    "id": "contract_labor",
+    "name": "Contract labor",
+    "schedule_c_line": "11",
+    "label": "Contract labor (line 11)"
+  },
+  {
+    "id": "insurance_other_than_health",
+    "name": "Insurance, other than health",
+    "schedule_c_line": "15",
+    "label": "Insurance, other than health (line 15)"
+  },
+  {
+    "id": "interest_other",
+    "name": "Interest: other",
+    "schedule_c_line": "16b",
+    "label": "Interest: other (line 16b)"
+  },
+  {
+    "id": "legal_and_professional_services",
+    "name": "Legal and professional services",
+    "schedule_c_line": "17",
+    "label": "Legal and professional services (line 17)"
+  },
+  {
+    "id": "office_expense",
+    "name": "Office expense",
+    "schedule_c_line": "18",
+    "label": "Office expense (line 18)"
+  },
+  {
+    "id": "rent_or_lease_equipment",
+    "name": "Rent or lease: equipment",
+    "schedule_c_line": "20a",
+    "label": "Rent or lease: equipment (line 20a)"
+  },
+  {
+    "id": "rent_or_lease_other_business_property",
+    "name": "Rent or lease: other business property",
+    "schedule_c_line": "20b",
+    "label": "Rent or lease: other business property (line 20b)"
+  },
+  {
+    "id": "repairs_and_maintenance",
+    "name": "Repairs and maintenance",
+    "schedule_c_line": "21",
+    "label": "Repairs and maintenance (line 21)"
+  },
+  {
+    "id": "supplies",
+    "name": "Supplies",
+    "schedule_c_line": "22",
+    "label": "Supplies (line 22)"
+  },
+  {
+    "id": "taxes_and_licenses",
+    "name": "Taxes and licenses",
+    "schedule_c_line": "23",
+    "label": "Taxes and licenses (line 23)"
+  },
+  {
+    "id": "travel",
+    "name": "Travel",
+    "schedule_c_line": "24a",
+    "label": "Travel (line 24a)"
+  },
+  {
+    "id": "deductible_meals",
+    "name": "Deductible meals",
+    "schedule_c_line": "24b",
+    "label": "Deductible meals (line 24b)"
+  },
+  {
+    "id": "utilities",
+    "name": "Utilities",
+    "schedule_c_line": "25",
+    "label": "Utilities (line 25)"
+  },
+  {
+    "id": "software_and_subscriptions",
+    "name": "Software and subscriptions",
+    "schedule_c_line": "27b",
+    "label": "Software and subscriptions (line 27b, other expenses)"
+  },
+  {
+    "id": "education_and_training",
+    "name": "Education and training",
+    "schedule_c_line": "27b",
+    "label": "Education and training (line 27b, other expenses)"
+  },
+  {
+    "id": "dues_and_memberships",
+    "name": "Dues and memberships",
+    "schedule_c_line": "27b",
+    "label": "Dues and memberships (line 27b, other expenses)"
+  },
+  {
+    "id": "bank_and_card_fees",
+    "name": "Bank and card fees",
+    "schedule_c_line": "27b",
+    "label": "Bank and card fees (line 27b, other expenses)"
+  },
+  {
+    "id": "books_and_publications",
+    "name": "Books and publications",
+    "schedule_c_line": "27b",
+    "label": "Books and publications (line 27b, other expenses)"
+  }
+]

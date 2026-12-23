@@ -1,0 +1,157 @@
+{
+  "case": "C01",
+  "description": "A short, clean statement",
+  "statement": {
+    "layout": "A",
+    "issuer": "Lichen Card Services",
+    "card_last4": "4821",
+    "period_start": "2026-01-01",
+    "period_end": "2026-01-31",
+    "payment_due_date": "2026-02-25",
+    "prints_transaction_count": true,
+    "summary": {
+      "previous_balance": 1184.37,
+      "payments": -1184.37,
+      "other_credits": 0,
+      "purchases": 648.1,
+      "fees": 0,
+      "interest": 0,
+      "new_balance": 648.1,
+      "transaction_count": 8,
+      "total_charges": 648.1,
+      "total_credits": -1184.37,
+      "payments_and_credits_subtotal": null,
+      "purchases_subtotal": null,
+      "fees_and_interest_subtotal": null
+    }
+  },
+  "rows": [
+    {
+      "page": 1,
+      "line": 1,
+      "component": "purchase",
+      "date": "2026-01-04",
+      "raw_description": "ZOOM.US 888-799-9666 CA",
+      "amount": 15.99,
+      "direction": "charge",
+      "vendor": "Zoom",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "component": "payment",
+      "date": "2026-01-06",
+      "raw_description": "PAYMENT THANK YOU WEB",
+      "amount": -1184.37,
+      "direction": "credit",
+      "vendor": "Card payment",
+      "category": null,
+      "exclusion": "transfer",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-01-08",
+      "raw_description": "STARBUCKS STORE 08812 BOSTON MA",
+      "amount": 18.65,
+      "direction": "charge",
+      "vendor": "Starbucks",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-01-12",
+      "raw_description": "STAPLES 00123 BOSTON MA",
+      "amount": 92.01,
+      "direction": "charge",
+      "vendor": "Staples",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-01-15",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 47.65,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-01-19",
+      "raw_description": "DELTA AIR LINES 0062384756120 ATLANTA GA",
+      "amount": 356.68,
+      "direction": "charge",
+      "vendor": "Delta",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-01-23",
+      "raw_description": "VERIZON WRLS P2154-01 800-922-0204 NJ",
+      "amount": 103.13,
+      "direction": "charge",
+      "vendor": "Verizon",
+      "category": [
+        "utilities"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-01-27",
+      "raw_description": "GITHUB, INC. SAN FRANCISCO CA",
+      "amount": 13.99,
+      "direction": "charge",
+      "vendor": "GitHub",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    }
+  ]
+}

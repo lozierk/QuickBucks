@@ -1,0 +1,997 @@
+{
+  "case": "C02",
+  "description": "Around v1's limit of roughly 60 rows",
+  "statement": {
+    "layout": "B",
+    "issuer": "Granite Ridge Card Co.",
+    "card_last4": "3390",
+    "period_start": "2026-03-01",
+    "period_end": "2026-03-31",
+    "payment_due_date": "2026-04-25",
+    "prints_transaction_count": false,
+    "summary": {
+      "previous_balance": 2410.55,
+      "payments": -2410.55,
+      "other_credits": -64.99,
+      "purchases": 6217.15,
+      "fees": 4.17,
+      "interest": 18.42,
+      "new_balance": 6174.75,
+      "transaction_count": null,
+      "total_charges": null,
+      "total_credits": null,
+      "payments_and_credits_subtotal": -2475.54,
+      "purchases_subtotal": 6217.15,
+      "fees_and_interest_subtotal": 22.59
+    }
+  },
+  "rows": [
+    {
+      "page": 1,
+      "line": 1,
+      "component": "credit",
+      "date": "2026-03-04",
+      "raw_description": "BEST BUY RETURN 00011234 BOSTON MA",
+      "amount": -64.99,
+      "direction": "credit",
+      "vendor": "Best Buy",
+      "category": [
+        "supplies",
+        "office_expense"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "component": "payment",
+      "date": "2026-03-07",
+      "raw_description": "PAYMENT RECEIVED - THANK YOU",
+      "amount": -2410.55,
+      "direction": "credit",
+      "vendor": "Card payment",
+      "category": null,
+      "exclusion": "transfer",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-03-02",
+      "raw_description": "BARNES & NOBLE #2741 BOSTON MA",
+      "amount": 68.69,
+      "direction": "charge",
+      "vendor": "Barnes & Noble",
+      "category": [
+        "books_and_publications"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-03-02",
+      "raw_description": "HILTON GARDEN INN BOSTON MA",
+      "amount": 490.77,
+      "direction": "charge",
+      "vendor": "Hilton",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-03-02",
+      "raw_description": "STAPLES 00123 BOSTON MA",
+      "amount": 96.14,
+      "direction": "charge",
+      "vendor": "Staples",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-03-02",
+      "raw_description": "LYFT *RIDE TUE 8AM SAN FRANCISCO CA",
+      "amount": 42.17,
+      "direction": "charge",
+      "vendor": "Lyft",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-03-03",
+      "raw_description": "GITHUB, INC. SAN FRANCISCO CA",
+      "amount": 13.74,
+      "direction": "charge",
+      "vendor": "GitHub",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-03-04",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 31.15,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-03-06",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 46.35,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-03-06",
+      "raw_description": "FIGMA MONTHLY SAN FRANCISCO CA",
+      "amount": 23.55,
+      "direction": "charge",
+      "vendor": "Figma",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-03-07",
+      "raw_description": "LYFT *RIDE TUE 8AM SAN FRANCISCO CA",
+      "amount": 31.27,
+      "direction": "charge",
+      "vendor": "Lyft",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 12,
+      "component": "purchase",
+      "date": "2026-03-08",
+      "raw_description": "GITHUB, INC. SAN FRANCISCO CA",
+      "amount": 7.74,
+      "direction": "charge",
+      "vendor": "GitHub",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 13,
+      "component": "purchase",
+      "date": "2026-03-08",
+      "raw_description": "SWEETGREEN BOSTON MA",
+      "amount": 40.78,
+      "direction": "charge",
+      "vendor": "Sweetgreen",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 14,
+      "component": "purchase",
+      "date": "2026-03-09",
+      "raw_description": "HILTON GARDEN INN BOSTON MA",
+      "amount": 209.05,
+      "direction": "charge",
+      "vendor": "Hilton",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 15,
+      "component": "purchase",
+      "date": "2026-03-09",
+      "raw_description": "COMCAST BUSINESS 800-391-3000 PA",
+      "amount": 124.8,
+      "direction": "charge",
+      "vendor": "Comcast Business",
+      "category": [
+        "utilities"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 16,
+      "component": "purchase",
+      "date": "2026-03-09",
+      "raw_description": "STAPLES 00123 BOSTON MA",
+      "amount": 155.79,
+      "direction": "charge",
+      "vendor": "Staples",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 17,
+      "component": "purchase",
+      "date": "2026-03-09",
+      "raw_description": "UPWORK -786543210REF SAN FRANCISCO CA",
+      "amount": 667.3,
+      "direction": "charge",
+      "vendor": "Upwork",
+      "category": [
+        "contract_labor"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 18,
+      "component": "purchase",
+      "date": "2026-03-09",
+      "raw_description": "THE CAPITAL GRILLE NYC NEW YORK NY",
+      "amount": 217.36,
+      "direction": "charge",
+      "vendor": "The Capital Grille",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 19,
+      "component": "purchase",
+      "date": "2026-03-09",
+      "raw_description": "LEGALZOOM.COM 323-962-8600 CA",
+      "amount": 161.05,
+      "direction": "charge",
+      "vendor": "LegalZoom",
+      "category": [
+        "legal_and_professional_services"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 20,
+      "component": "purchase",
+      "date": "2026-03-10",
+      "raw_description": "HYATT REGENCY DENVER CO",
+      "amount": 399.3,
+      "direction": "charge",
+      "vendor": "Hyatt",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 1,
+      "component": "purchase",
+      "date": "2026-03-10",
+      "raw_description": "1PASSWORD TORONTO ON",
+      "amount": 12.37,
+      "direction": "charge",
+      "vendor": "1Password",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 2,
+      "component": "purchase",
+      "date": "2026-03-10",
+      "raw_description": "OFFICE DEPOT #2215 DENVER CO",
+      "amount": 61.01,
+      "direction": "charge",
+      "vendor": "Office Depot",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-03-12",
+      "raw_description": "OFFICE DEPOT #2215 DENVER CO",
+      "amount": 82.61,
+      "direction": "charge",
+      "vendor": "Office Depot",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-03-12",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 49.67,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-03-13",
+      "raw_description": "GOOGLE *CLOUD 4K8JZQ CC@GOOGLE.COM",
+      "amount": 82.07,
+      "direction": "charge",
+      "vendor": "Google Cloud",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-03-14",
+      "raw_description": "BARNES & NOBLE #2741 BOSTON MA",
+      "amount": 63.82,
+      "direction": "charge",
+      "vendor": "Barnes & Noble",
+      "category": [
+        "books_and_publications"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-03-14",
+      "raw_description": "MARRIOTT CHICAGO DOWNTOWN CHICAGO IL",
+      "amount": 202.97,
+      "direction": "charge",
+      "vendor": "Marriott",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-03-14",
+      "raw_description": "SLACK T04QXR8LK SAN FRANCISCO CA",
+      "amount": 10.2,
+      "direction": "charge",
+      "vendor": "Slack",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-03-15",
+      "raw_description": "SQ *BLUE BOTTLE COFFEE OAKLAND CA",
+      "amount": 15.07,
+      "direction": "charge",
+      "vendor": "Blue Bottle Coffee",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-03-15",
+      "raw_description": "UBREAKIFIX #412 BOSTON MA",
+      "amount": 248.55,
+      "direction": "charge",
+      "vendor": "uBreakiFix",
+      "category": [
+        "repairs_and_maintenance"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-03-15",
+      "raw_description": "AMTRAK .COM 2410876 WASHINGTON DC",
+      "amount": 185.79,
+      "direction": "charge",
+      "vendor": "Amtrak",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 12,
+      "component": "purchase",
+      "date": "2026-03-16",
+      "raw_description": "COURSERA.ORG MOUNTAIN VIEW CA",
+      "amount": 48.73,
+      "direction": "charge",
+      "vendor": "Coursera",
+      "category": [
+        "education_and_training"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 13,
+      "component": "purchase",
+      "date": "2026-03-16",
+      "raw_description": "FIGMA MONTHLY SAN FRANCISCO CA",
+      "amount": 33.31,
+      "direction": "charge",
+      "vendor": "Figma",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 14,
+      "component": "purchase",
+      "date": "2026-03-16",
+      "raw_description": "HISCOX INC 866-283-7545 NY",
+      "amount": 88.05,
+      "direction": "charge",
+      "vendor": "Hiscox",
+      "category": [
+        "insurance_other_than_health"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 15,
+      "component": "purchase",
+      "date": "2026-03-17",
+      "raw_description": "VERIZON WRLS P2154-01 800-922-0204 NJ",
+      "amount": 77.5,
+      "direction": "charge",
+      "vendor": "Verizon",
+      "category": [
+        "utilities"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 16,
+      "component": "purchase",
+      "date": "2026-03-19",
+      "raw_description": "GOOGLE *ADS8812734 CC@GOOGLE.COM",
+      "amount": 287.08,
+      "direction": "charge",
+      "vendor": "Google Ads",
+      "category": [
+        "advertising"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 17,
+      "component": "purchase",
+      "date": "2026-03-19",
+      "raw_description": "USPS PO 2459870123 BOSTON MA",
+      "amount": 12.81,
+      "direction": "charge",
+      "vendor": "USPS",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 18,
+      "component": "purchase",
+      "date": "2026-03-20",
+      "raw_description": "MICROSOFT*365 BUSINESS MSBILL.INFO WA",
+      "amount": 16.45,
+      "direction": "charge",
+      "vendor": "Microsoft 365",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 19,
+      "component": "purchase",
+      "date": "2026-03-20",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 51.96,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 2,
+      "line": 20,
+      "component": "purchase",
+      "date": "2026-03-21",
+      "raw_description": "GOOGLE *ADS8812734 CC@GOOGLE.COM",
+      "amount": 266.21,
+      "direction": "charge",
+      "vendor": "Google Ads",
+      "category": [
+        "advertising"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 1,
+      "component": "purchase",
+      "date": "2026-03-21",
+      "raw_description": "DROPBOX*7HG2K1 SAN FRANCISCO CA",
+      "amount": 16.34,
+      "direction": "charge",
+      "vendor": "Dropbox",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 2,
+      "component": "purchase",
+      "date": "2026-03-22",
+      "raw_description": "STARBUCKS STORE 08812 BOSTON MA",
+      "amount": 12.98,
+      "direction": "charge",
+      "vendor": "Starbucks",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-03-22",
+      "raw_description": "STAPLES 00123 BOSTON MA",
+      "amount": 92.99,
+      "direction": "charge",
+      "vendor": "Staples",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-03-23",
+      "raw_description": "E-ZPASS MA REPLENISH 877-627-7745 MA",
+      "amount": 33.39,
+      "direction": "charge",
+      "vendor": "E-ZPass",
+      "category": [
+        "parking_and_tolls"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-03-23",
+      "raw_description": "SOUTHWEST AIRLINES 5262140981 DALLAS TX",
+      "amount": 409.31,
+      "direction": "charge",
+      "vendor": "Southwest Airlines",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-03-23",
+      "raw_description": "HYATT REGENCY DENVER CO",
+      "amount": 344.99,
+      "direction": "charge",
+      "vendor": "Hyatt",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-03-24",
+      "raw_description": "MICROSOFT*365 BUSINESS MSBILL.INFO WA",
+      "amount": 13.45,
+      "direction": "charge",
+      "vendor": "Microsoft 365",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-03-24",
+      "raw_description": "BARNES & NOBLE #2741 BOSTON MA",
+      "amount": 52.72,
+      "direction": "charge",
+      "vendor": "Barnes & Noble",
+      "category": [
+        "books_and_publications"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-03-26",
+      "raw_description": "STARBUCKS STORE 08812 BOSTON MA",
+      "amount": 16.2,
+      "direction": "charge",
+      "vendor": "Starbucks",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-03-28",
+      "raw_description": "FIGMA MONTHLY SAN FRANCISCO CA",
+      "amount": 39.56,
+      "direction": "charge",
+      "vendor": "Figma",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-03-28",
+      "raw_description": "FEDEX OFFICE 1234 BOSTON MA",
+      "amount": 30.9,
+      "direction": "charge",
+      "vendor": "FedEx Office",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 12,
+      "component": "purchase",
+      "date": "2026-03-28",
+      "raw_description": "STARBUCKS STORE 08812 BOSTON MA",
+      "amount": 7.28,
+      "direction": "charge",
+      "vendor": "Starbucks",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 13,
+      "component": "purchase",
+      "date": "2026-03-28",
+      "raw_description": "LYFT *RIDE TUE 8AM SAN FRANCISCO CA",
+      "amount": 37.11,
+      "direction": "charge",
+      "vendor": "Lyft",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 14,
+      "component": "purchase",
+      "date": "2026-03-28",
+      "raw_description": "E-ZPASS MA REPLENISH 877-627-7745 MA",
+      "amount": 33.97,
+      "direction": "charge",
+      "vendor": "E-ZPass",
+      "category": [
+        "parking_and_tolls"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 15,
+      "component": "purchase",
+      "date": "2026-03-30",
+      "raw_description": "1PASSWORD TORONTO ON",
+      "amount": 12.13,
+      "direction": "charge",
+      "vendor": "1Password",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 16,
+      "component": "purchase",
+      "date": "2026-03-30",
+      "raw_description": "AMAZON WEB SERVICES AWS.AMAZON.CO WA",
+      "amount": 136.13,
+      "direction": "charge",
+      "vendor": "Amazon Web Services",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 17,
+      "component": "purchase",
+      "date": "2026-03-31",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 55.25,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 18,
+      "component": "purchase",
+      "date": "2026-03-31",
+      "raw_description": "STAPLES 00123 BOSTON MA",
+      "amount": 149.22,
+      "direction": "charge",
+      "vendor": "Staples",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 19,
+      "component": "fee",
+      "date": "2026-03-14",
+      "raw_description": "FOREIGN TRANSACTION FEE",
+      "amount": 4.17,
+      "direction": "charge",
+      "vendor": "Foreign transaction fee",
+      "category": [
+        "bank_and_card_fees"
+      ],
+      "exclusion": null,
+      "finance_charge": true,
+      "rule_hit": false
+    },
+    {
+      "page": 3,
+      "line": 20,
+      "component": "interest",
+      "date": "2026-03-31",
+      "raw_description": "INTEREST CHARGED ON PURCHASES",
+      "amount": 18.42,
+      "direction": "charge",
+      "vendor": "Interest charge",
+      "category": [
+        "interest_other"
+      ],
+      "exclusion": null,
+      "finance_charge": true,
+      "rule_hit": false
+    }
+  ]
+}

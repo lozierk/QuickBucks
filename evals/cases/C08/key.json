@@ -1,0 +1,215 @@
+{
+  "case": "C08",
+  "description": "No printed summary; a low-volume card answered no (R36)",
+  "statement": {
+    "layout": "A",
+    "issuer": "Lichen Card Services",
+    "card_last4": "7730",
+    "period_start": "2026-06-01",
+    "period_end": "2026-06-30",
+    "payment_due_date": "2026-07-25",
+    "prints_transaction_count": false,
+    "summary": {
+      "previous_balance": null,
+      "payments": null,
+      "other_credits": null,
+      "purchases": null,
+      "fees": null,
+      "interest": null,
+      "new_balance": null,
+      "transaction_count": null,
+      "total_charges": null,
+      "total_credits": null,
+      "payments_and_credits_subtotal": null,
+      "purchases_subtotal": null,
+      "fees_and_interest_subtotal": null
+    }
+  },
+  "rows": [
+    {
+      "page": 1,
+      "line": 1,
+      "component": "fee",
+      "date": "2026-06-01",
+      "raw_description": "ANNUAL MEMBERSHIP FEE",
+      "amount": 95,
+      "direction": "charge",
+      "vendor": "Annual fee",
+      "category": null,
+      "exclusion": "personal",
+      "finance_charge": true,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "component": "payment",
+      "date": "2026-06-03",
+      "raw_description": "PAYMENT THANK YOU WEB",
+      "amount": -264.18,
+      "direction": "credit",
+      "vendor": "Card payment",
+      "category": null,
+      "exclusion": "transfer",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-06-03",
+      "raw_description": "USPS PO 2459870123 BOSTON MA",
+      "amount": 24.55,
+      "direction": "charge",
+      "vendor": "USPS",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-06-08",
+      "raw_description": "SP+ PARKING 1234 BOSTON MA",
+      "amount": 24.75,
+      "direction": "charge",
+      "vendor": "SP+ Parking",
+      "category": [
+        "parking_and_tolls"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-06-12",
+      "raw_description": "LYFT *RIDE TUE 8AM SAN FRANCISCO CA",
+      "amount": 46.52,
+      "direction": "charge",
+      "vendor": "Lyft",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-06-13",
+      "raw_description": "SQ *BLUE BOTTLE COFFEE OAKLAND CA",
+      "amount": 16.92,
+      "direction": "charge",
+      "vendor": "Blue Bottle Coffee",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-06-17",
+      "raw_description": "EXXONMOBIL 97823412 NEWTON MA",
+      "amount": 51.7,
+      "direction": "charge",
+      "vendor": "ExxonMobil",
+      "category": null,
+      "exclusion": "personal",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-06-20",
+      "raw_description": "SWEETGREEN BOSTON MA",
+      "amount": 31.63,
+      "direction": "charge",
+      "vendor": "Sweetgreen",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-06-22",
+      "raw_description": "STARBUCKS STORE 08812 BOSTON MA",
+      "amount": 21.07,
+      "direction": "charge",
+      "vendor": "Starbucks",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-06-23",
+      "raw_description": "AMTRAK .COM 2410876 WASHINGTON DC",
+      "amount": 146.89,
+      "direction": "charge",
+      "vendor": "Amtrak",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-06-25",
+      "raw_description": "BARNES & NOBLE #2741 BOSTON MA",
+      "amount": 33.31,
+      "direction": "charge",
+      "vendor": "Barnes & Noble",
+      "category": [
+        "books_and_publications"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 12,
+      "component": "interest",
+      "date": "2026-06-30",
+      "raw_description": "INTEREST CHARGE ON PURCHASES",
+      "amount": 7.93,
+      "direction": "charge",
+      "vendor": "Interest charge",
+      "category": null,
+      "exclusion": "personal",
+      "finance_charge": true,
+      "rule_hit": false
+    }
+  ]
+}

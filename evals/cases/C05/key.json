@@ -1,0 +1,366 @@
+{
+  "case": "C05",
+  "description": "A card payment, a refund, a fee, an interest charge and a reversal of the fee",
+  "statement": {
+    "layout": "B",
+    "issuer": "Granite Ridge Card Co.",
+    "card_last4": "3390",
+    "period_start": "2026-04-01",
+    "period_end": "2026-04-30",
+    "payment_due_date": "2026-05-25",
+    "prints_transaction_count": true,
+    "summary": {
+      "previous_balance": 1250,
+      "payments": -1250,
+      "other_credits": -84.2,
+      "purchases": 1930.45,
+      "fees": 0,
+      "interest": 21.37,
+      "new_balance": 1867.62,
+      "transaction_count": 21,
+      "total_charges": 1990.82,
+      "total_credits": -1373.2,
+      "payments_and_credits_subtotal": -1334.2,
+      "purchases_subtotal": 1930.45,
+      "fees_and_interest_subtotal": 21.37
+    }
+  },
+  "rows": [
+    {
+      "page": 1,
+      "line": 1,
+      "component": "payment",
+      "date": "2026-04-06",
+      "raw_description": "PAYMENT THANK YOU WEB",
+      "amount": -1250,
+      "direction": "credit",
+      "vendor": "Card payment",
+      "category": null,
+      "exclusion": "transfer",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "component": "credit",
+      "date": "2026-04-10",
+      "raw_description": "DELTA AIR LINES REFUND 0062384771904 ATLANTA GA",
+      "amount": -84.2,
+      "direction": "credit",
+      "vendor": "Delta",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-04-02",
+      "raw_description": "ZOOM.US 888-799-9666 CA",
+      "amount": 15.57,
+      "direction": "charge",
+      "vendor": "Zoom",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-04-02",
+      "raw_description": "FIGMA MONTHLY SAN FRANCISCO CA",
+      "amount": 36.62,
+      "direction": "charge",
+      "vendor": "Figma",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-04-06",
+      "raw_description": "UBER *TRIP HELP.UBER.COM CA",
+      "amount": 38.65,
+      "direction": "charge",
+      "vendor": "Uber",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-04-06",
+      "raw_description": "VERIZON WRLS P2154-01 800-922-0204 NJ",
+      "amount": 73.12,
+      "direction": "charge",
+      "vendor": "Verizon",
+      "category": [
+        "utilities"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-04-06",
+      "raw_description": "USPS PO 2459870123 BOSTON MA",
+      "amount": 48.43,
+      "direction": "charge",
+      "vendor": "USPS",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-04-09",
+      "raw_description": "BARNES & NOBLE #2741 BOSTON MA",
+      "amount": 37.89,
+      "direction": "charge",
+      "vendor": "Barnes & Noble",
+      "category": [
+        "books_and_publications"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-04-10",
+      "raw_description": "SP+ PARKING 1234 BOSTON MA",
+      "amount": 24.85,
+      "direction": "charge",
+      "vendor": "SP+ Parking",
+      "category": [
+        "parking_and_tolls"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-04-13",
+      "raw_description": "MARRIOTT CHICAGO DOWNTOWN CHICAGO IL",
+      "amount": 537,
+      "direction": "charge",
+      "vendor": "Marriott",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-04-16",
+      "raw_description": "ADOBE *CREATIVE CLD 800-833-6687 CA",
+      "amount": 58.4,
+      "direction": "charge",
+      "vendor": "Adobe",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 12,
+      "component": "purchase",
+      "date": "2026-04-16",
+      "raw_description": "DELTA AIR LINES 0062384756120 ATLANTA GA",
+      "amount": 352.09,
+      "direction": "charge",
+      "vendor": "Delta",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 13,
+      "component": "purchase",
+      "date": "2026-04-16",
+      "raw_description": "GOOGLE *ADS8812734 CC@GOOGLE.COM",
+      "amount": 243.16,
+      "direction": "charge",
+      "vendor": "Google Ads",
+      "category": [
+        "advertising"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 14,
+      "component": "purchase",
+      "date": "2026-04-17",
+      "raw_description": "SWEETGREEN BOSTON MA",
+      "amount": 33.37,
+      "direction": "charge",
+      "vendor": "Sweetgreen",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 15,
+      "component": "purchase",
+      "date": "2026-04-19",
+      "raw_description": "HISCOX INC 866-283-7545 NY",
+      "amount": 38.57,
+      "direction": "charge",
+      "vendor": "Hiscox",
+      "category": [
+        "insurance_other_than_health"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 16,
+      "component": "purchase",
+      "date": "2026-04-24",
+      "raw_description": "THE CAPITAL GRILLE NYC NEW YORK NY",
+      "amount": 292.42,
+      "direction": "charge",
+      "vendor": "The Capital Grille",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 17,
+      "component": "purchase",
+      "date": "2026-04-27",
+      "raw_description": "STAPLES 00123 BOSTON MA",
+      "amount": 64.37,
+      "direction": "charge",
+      "vendor": "Staples",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 18,
+      "component": "purchase",
+      "date": "2026-04-27",
+      "raw_description": "UDEMY ONLINE COURSE SAN FRANCISCO CA",
+      "amount": 35.94,
+      "direction": "charge",
+      "vendor": "Udemy",
+      "category": [
+        "education_and_training"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 19,
+      "component": "fee",
+      "date": "2026-04-08",
+      "raw_description": "LATE FEE",
+      "amount": 39,
+      "direction": "charge",
+      "vendor": "Late fee",
+      "category": [
+        "bank_and_card_fees"
+      ],
+      "exclusion": null,
+      "finance_charge": true,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 20,
+      "component": "fee",
+      "date": "2026-04-12",
+      "raw_description": "LATE FEE REVERSAL",
+      "amount": -39,
+      "direction": "credit",
+      "vendor": "Late fee",
+      "category": [
+        "bank_and_card_fees"
+      ],
+      "exclusion": null,
+      "finance_charge": true,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 21,
+      "component": "interest",
+      "date": "2026-04-30",
+      "raw_description": "INTEREST CHARGE ON PURCHASES",
+      "amount": 21.37,
+      "direction": "charge",
+      "vendor": "Interest charge",
+      "category": [
+        "interest_other"
+      ],
+      "exclusion": null,
+      "finance_charge": true,
+      "rule_hit": false
+    }
+  ]
+}

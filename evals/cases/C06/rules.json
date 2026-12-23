@@ -1,0 +1,62 @@
+[
+  {
+    "vendor": "Google Ads",
+    "category_id": "advertising",
+    "varies": false,
+    "vendor_key": "google ads"
+  },
+  {
+    "vendor": "Google Cloud",
+    "category_id": "software_and_subscriptions",
+    "varies": false,
+    "vendor_key": "google cloud"
+  },
+  {
+    "vendor": "Notion",
+    "category_id": "office_expense",
+    "varies": false,
+    "vendor_key": "notion"
+  },
+  {
+    "vendor": "Zoom",
+    "category_id": "software_and_subscriptions",
+    "varies": false,
+    "vendor_key": "zoom"
+  },
+  {
+    "vendor": "Slack",
+    "category_id": "software_and_subscriptions",
+    "varies": false,
+    "vendor_key": "slack"
+  },
+  {
+    "vendor": "Delta",
+    "category_id": "travel",
+    "varies": false,
+    "vendor_key": "delta"
+  },
+  {
+    "vendor": "Uber",
+    "category_id": "travel",
+    "varies": false,
+    "vendor_key": "uber"
+  },
+  {
+    "vendor": "Starbucks",
+    "category_id": "deductible_meals",
+    "varies": false,
+    "vendor_key": "starbucks"
+  },
+  {
+    "vendor": "Verizon",
+    "category_id": "utilities",
+    "varies": false,
+    "vendor_key": "verizon"
+  },
+  {
+    "vendor": "Amazon Marketplace",
+    "category_id": null,
+    "varies": true,
+    "vendor_key": "amazon marketplace"
+  }
+]

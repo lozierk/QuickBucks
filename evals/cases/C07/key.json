@@ -1,0 +1,270 @@
+{
+  "case": "C07",
+  "description": "A scanned PDF with no text layer (R31)",
+  "statement": {
+    "layout": "B",
+    "issuer": "Granite Ridge Card Co.",
+    "card_last4": "3390",
+    "period_start": "2026-05-01",
+    "period_end": "2026-05-31",
+    "payment_due_date": "2026-06-25",
+    "prints_transaction_count": false,
+    "summary": {
+      "previous_balance": 1316.4,
+      "payments": -1316.4,
+      "other_credits": 0,
+      "purchases": 1190.66,
+      "fees": 0,
+      "interest": 12.66,
+      "new_balance": 1203.32,
+      "transaction_count": null,
+      "total_charges": null,
+      "total_credits": null,
+      "payments_and_credits_subtotal": -1316.4,
+      "purchases_subtotal": 1190.66,
+      "fees_and_interest_subtotal": 12.66
+    },
+    "scanned": true
+  },
+  "rows": [
+    {
+      "page": 1,
+      "line": 1,
+      "component": "payment",
+      "date": "2026-05-05",
+      "raw_description": "PAYMENT RECEIVED - THANK YOU",
+      "amount": -1316.4,
+      "direction": "credit",
+      "vendor": "Card payment",
+      "category": null,
+      "exclusion": "transfer",
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 2,
+      "component": "purchase",
+      "date": "2026-05-07",
+      "raw_description": "ZOOM.US 888-799-9666 CA",
+      "amount": 15.99,
+      "direction": "charge",
+      "vendor": "Zoom",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 3,
+      "component": "purchase",
+      "date": "2026-05-07",
+      "raw_description": "UNITED AIRLINES 0162345678901 HOUSTON TX",
+      "amount": 210.51,
+      "direction": "charge",
+      "vendor": "United Airlines",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 4,
+      "component": "purchase",
+      "date": "2026-05-11",
+      "raw_description": "FACEBK *ADS 7JQ2NK8 MENLO PARK CA",
+      "amount": 89.48,
+      "direction": "charge",
+      "vendor": "Meta Ads",
+      "category": [
+        "advertising"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 5,
+      "component": "purchase",
+      "date": "2026-05-18",
+      "raw_description": "PANERA BREAD #601234 CHICAGO IL",
+      "amount": 17.45,
+      "direction": "charge",
+      "vendor": "Panera Bread",
+      "category": [
+        "deductible_meals"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 6,
+      "component": "purchase",
+      "date": "2026-05-18",
+      "raw_description": "E-ZPASS MA REPLENISH 877-627-7745 MA",
+      "amount": 21.56,
+      "direction": "charge",
+      "vendor": "E-ZPass",
+      "category": [
+        "parking_and_tolls"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 7,
+      "component": "purchase",
+      "date": "2026-05-20",
+      "raw_description": "LYFT *RIDE TUE 8AM SAN FRANCISCO CA",
+      "amount": 24.55,
+      "direction": "charge",
+      "vendor": "Lyft",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 8,
+      "component": "purchase",
+      "date": "2026-05-21",
+      "raw_description": "OFFICE DEPOT #2215 DENVER CO",
+      "amount": 127.77,
+      "direction": "charge",
+      "vendor": "Office Depot",
+      "category": [
+        "office_expense",
+        "supplies"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 9,
+      "component": "purchase",
+      "date": "2026-05-24",
+      "raw_description": "LEGALZOOM.COM 323-962-8600 CA",
+      "amount": 81.78,
+      "direction": "charge",
+      "vendor": "LegalZoom",
+      "category": [
+        "legal_and_professional_services"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 10,
+      "component": "purchase",
+      "date": "2026-05-24",
+      "raw_description": "COURSERA.ORG MOUNTAIN VIEW CA",
+      "amount": 65.72,
+      "direction": "charge",
+      "vendor": "Coursera",
+      "category": [
+        "education_and_training"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 11,
+      "component": "purchase",
+      "date": "2026-05-28",
+      "raw_description": "AMAZON WEB SERVICES AWS.AMAZON.CO WA",
+      "amount": 42.54,
+      "direction": "charge",
+      "vendor": "Amazon Web Services",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 12,
+      "component": "purchase",
+      "date": "2026-05-30",
+      "raw_description": "DROPBOX*7HG2K1 SAN FRANCISCO CA",
+      "amount": 16.46,
+      "direction": "charge",
+      "vendor": "Dropbox",
+      "category": [
+        "software_and_subscriptions"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 13,
+      "component": "purchase",
+      "date": "2026-05-31",
+      "raw_description": "HYATT REGENCY DENVER CO",
+      "amount": 377.83,
+      "direction": "charge",
+      "vendor": "Hyatt",
+      "category": [
+        "travel"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 14,
+      "component": "purchase",
+      "date": "2026-05-31",
+      "raw_description": "COMCAST BUSINESS 800-391-3000 PA",
+      "amount": 99.02,
+      "direction": "charge",
+      "vendor": "Comcast Business",
+      "category": [
+        "utilities"
+      ],
+      "exclusion": null,
+      "finance_charge": false,
+      "rule_hit": false
+    },
+    {
+      "page": 1,
+      "line": 15,
+      "component": "interest",
+      "date": "2026-05-31",
+      "raw_description": "INTEREST CHARGED ON PURCHASES",
+      "amount": 12.66,
+      "direction": "charge",
+      "vendor": "Interest charge",
+      "category": [
+        "interest_other"
+      ],
+      "exclusion": null,
+      "finance_charge": true,
+      "rule_hit": false
+    }
+  ]
+}
