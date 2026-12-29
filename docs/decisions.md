@@ -86,6 +86,7 @@ QuickBucks replaces QuickBooks for one solo consultant who needs two things: eas
 
 - **Reference does:** The earlier private prototype's "Try Demo" loads 15 sample transactions without calling Claude.
 - **We chose to:** seed the app with a synthetic statement PDF, the same one the eval tests (R28, eval case C09). The demo runs the real extraction, so it needs the Anthropic API key.
+- **As built:** `npm run seed` creates the demo user and nothing else. The demo statement is `evals/cases/C09/statement.pdf`, which the user uploads, so the demo account starts with an empty Review queue.
 - **Reason:** The Definition of done requires the demo to run end to end on the seed statement. A fake demo that skips extraction would show the core loop without proving it.
 
 ### One user, no accountant access
@@ -161,7 +162,7 @@ QuickBucks replaces QuickBooks for one solo consultant who needs two things: eas
 ### The gold eval is a build task
 
 - **We chose:** to have the backend engineer build `evals/` from `docs/eval-plan.md`. Each case's answer key is written first and its statement PDF is generated from the key. The eval runs the same extraction code as the upload.
-- **Reason:** Item 2 of the Definition of done can't be met without it. The seed script loads eval case C09, so the demo statement is the one the eval tested.
+- **Reason:** Item 2 of the Definition of done can't be met without it. The demo statement is eval case C09, so it is the one the eval tested. (As built, the seed script does not load it; the user uploads it. See "A seeded demo statement" above.)
 
 ### Amounts are signed, with a direction on every row
 

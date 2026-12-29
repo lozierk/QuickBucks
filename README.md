@@ -4,11 +4,11 @@ QuickBucks reads a credit card statement PDF, puts every transaction in a review
 
 This is my Assignment 2B for the Forward Deployed Engineering Bootcamp. A team of AI sub-agents built it from a written spec, using the Sprint Zero kit. I wrote the spec, attacked it on paper before the build, reviewed each build stage, and tested the result by hand.
 
-**Demo video (60 to 90 seconds):** to be added.
+**Demo video (90 seconds):** [watch it on Google Drive](https://drive.google.com/file/d/1_WT1wCRLpQl0eQvoXasQ_z9g3D_-er1a/view)
 
 | | |
 |---|---|
-| Eval | **PASS** on nine synthetic statements, all 340 transactions captured exactly |
+| Eval | **PASS** on nine synthetic statements: all 340 transactions matched on date, amount and direction |
 | QA | No Must-have criterion failed. Three are untested |
 | Ready to demo, by the kit's rule | **NO**, because of those three. [Why I accept that](#ready-to-demo-no) |
 | Runs | Locally. Not deployed |
@@ -16,11 +16,11 @@ This is my Assignment 2B for the Forward Deployed Engineering Bootcamp. A team o
 ## What it does
 
 1. **Upload.** Sign in and upload a statement PDF. Claude (`claude-sonnet-5-5`) reads every transaction: date, signed amount, vendor and a suggested Schedule C category.
-2. **Check.** The app compares what it read with the statement's own printed totals, and with the text of each line. If either check fails, no row from that statement can post until you fix the rows or confirm the import with a reason.
+2. **Check.** The app compares what it read with the statement's own printed totals, and with the text of each line. If the printed totals disagree, or neither check could run, no row from that statement can post until you fix the rows or confirm the import with a reason. A warning on a single line is shown but does not block posting on its own.
 3. **Review.** Edit a vendor or category. Mark a row Personal or Transfer. Each row needs a business purpose before it can post.
 4. **Remember.** Choosing a category for a vendor can save a rule. Later statements arrive with that category, marked RULE.
 5. **Post.** Posted rows land in the ledger by month. A posted row is never deleted. Editing or voiding one needs a reason, and the change goes into an append-only audit log.
-6. **Export.** Download an .xlsx with a Summary tab and a tab per month, or a year-to-date CSV.
+6. **Export.** Download an .xlsx with a Summary tab and a tab per month, or a year-to-date CSV. Both hold each row's current values. The source of each row and the history of its changes stay in the app.
 
 ## Eval result
 
@@ -63,7 +63,7 @@ Two results in the second QA pass rest on a stand-in, and the reports say so. "A
 | Red-team | A second model attacked the spec and the battle plan. It returned 57 findings and a verdict of REWORK. Every finding was amended, rebutted with a reason or deferred before the build started |
 | Build | Three stages (two backend, one frontend), each built by a sub-agent on the first attempt. I had each stage audited and read the key functions myself. Eleven fixes went back, eight from those reviews and three from the hand test |
 | Hand test | I used the app as a user. That found three defects the audits had missed, each fixed the same day. In each one the code matched the spec, and the spec did not match how a person uses the screen |
-| QA | A QA agent tested every acceptance criterion, in two passes: 164 of 165 API tests, a browser walk of the core loop, and the eval |
+| QA | A QA agent tested the acceptance criteria in two passes, all but the three listed above: 164 of 165 API tests, a browser walk of sign-up, login, logout, the protected pages and the core loop, and the eval |
 
 One example of what the red-team caught: a scanned statement with no printed summary had no backstop, so wrong rows could have posted unchecked. The spec now blocks posting from any import that nothing could verify.
 
@@ -103,9 +103,12 @@ Seeding a brand-new Supabase project is one of the three untested criteria above
 
 `npm run eval` runs the full eval. It calls the model and stops after ten logged runs.
 
+The app and `npm test` need nothing more. QA's three browser scripts (`tests/demo-walk.mjs`, `tests/pass2-seeded.mjs`, `tests/pass2-uploads.mjs`) also need Playwright and its Chromium browser, which are not in `package.json`: `npm install --no-save playwright`, then `npx playwright install chromium`.
+
 ## Known issues
 
 - **Ledger tabs can show another tab's rows.** If you click two month tabs quickly, a late reply from the first can land under the second. Found in the code and in one QA run; not fixed.
+- **The line check can pass a wrong amount or date.** If the model misreads an amount or a date on a row that sits in the right place on the page, the line check still pairs the row with its line and reports no problem. A wrong amount is then caught only by the printed totals, and two errors that cancel out would not move them. A wrong date is not caught at all. Found by reading `checkLines` in `lib/extraction/checks.js` after QA; not reproduced by a test; not fixed.
 - **The API stores a note made only of spaces.** The page trims it; the server does not. This is the one failing API test.
 - **Two Should-have stories are not built:** a page listing imported statements, and a "Flagged only" filter.
 - **Vendor cleanup is 91.8%,** with no bar set. Example: "Delta Air Lines" where the key says "Delta".
